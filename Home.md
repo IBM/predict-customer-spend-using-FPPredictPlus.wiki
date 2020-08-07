@@ -44,7 +44,7 @@ Examples of regression problems include:
 * Given historical data, predict the temperature
 * Given historical data, predict the sales
 * Given historical data, predict the house price
-* Given historical data, predict customer spend (this code pattern)
+* Given historical data, predict customer spend (`this code pattern`)
 
 # Flow
 
